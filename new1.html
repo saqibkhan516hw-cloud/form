@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+.container {
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #971641;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 3px;
+    font-weight: bold;
+}
+
+input[type="email"],
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #b61c24;
+    border-radius: 4px;
+}
+
+.radio-group label {
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+.btn-box {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.submit-btn {
+    flex: 1;
+    background: #310b9b;
+    color: rgb(228, 205, 205);
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.reset-btn {
+    flex: 1;
+    background: #8f7977;
+    color: white;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.fav-title {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.checkbox-group label {
+    display: block;
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h2>Form</h2>
+
+    <form>
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>name</label>
+        <input type="text">
+
+        <label>number</label>
+        <input type="number">
+
+        <label>date</label>
+        <input type="date">
+
+        <label>are you sure?</label>
+        <div class="radio-group">
+            <label><input type="radio" name="sure"> Yes</label>
+            <label><input type="radio" name="sure" checked> No</label>
+        </div>
+
+        <div class="btn-box">
+            <button type="submit" class="submit-btn">submit now</button>
+            <button type="reset" class="reset-btn">Reset</button>
+        </div>
+
+        <p class="fav-title">Select your favorite fruits:</p>
+
+        <div class="checkbox-group">
+            <label><input type="checkbox"> Apple</label>
+            <label><input type="checkbox"> Banana</label>
+            <label><input type="checkbox"> Mango</label>
+            <label><input type="checkbox"> Orange</label>
+        </div>
+
+    </form>
+</div>
+</body>
+</html>
